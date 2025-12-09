@@ -1,6 +1,6 @@
 Nama : Yulia Sagita Putri
 
-NIM  : (isi NIM kamu)
+NIM  : D0223022
 
 Prodi Informatika
 
